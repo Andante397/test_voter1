@@ -11,6 +11,6 @@ change 1 & 2:add light detect section
 
 change 3: change from 4 colors to another opinion（long/short way）
 
-change 4: defination of different strategy : short way 0.5-1s then change direction; long way 3-6s then change direction
+change 4: defination of different strategy : short way: moving 0.5-1s then changing direction; long way: moving 3-6s then changing direction
 
 change 5: change the initial setting from random to equal setting
